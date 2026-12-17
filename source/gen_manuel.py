@@ -251,7 +251,7 @@ def build(units, sections, qt, plan):
     # ---------------------------------------------------------------- couverture
     A('<h1>法国业余无线电操作员证书备考教材（中文版）</h1>')
     A('<p class="lead">Certificat d\'opérateur du service amateur — 法国业余无线电操作员证书'
-      '（CEPT/HAREC 级别·单一等级）· Thelia（F4NTH）基于 F6KGL《COURS》整理</p>')
+      '（CEPT/HAREC 级别·单一等级）<br>Thelia（F4NTH）基于 F6KGL《COURS》整理</p>')
     A('<div class="note"><b>本教材是什么：</b>把法国最主流的免费备考教材（F6KGL 的《COURS》，'
       '2025 年 11 月版）逐章改写为中文，并按 Exam\'1 题库（2692 道真题）的实际题目分布'
       '标出每节的题量与典型考法。你可以一边读中文讲解，一边用 <code>Exam1/questions/questions.json</code>'
