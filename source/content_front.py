@@ -30,7 +30,6 @@ def render(by_id, units):
     A = o.append
     A('<hr>')
     A('<h2 id="avant-propos">写在前面：这本教材怎么用</h2>')
-    A('<p>由 F4NTH 整理</p>')
 
     A('<h3>1. 适用对象</h3>')
     A('<p>本教材写给<b>中文母语、有无线电基础、法语约 B1</b>的人。'
